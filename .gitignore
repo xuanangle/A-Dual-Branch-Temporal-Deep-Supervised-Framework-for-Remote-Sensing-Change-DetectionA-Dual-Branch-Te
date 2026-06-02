@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets and sample data
+gt_cd/
+tm1/
+tm2/
+Data/
+Data_path/
+dataset/
+datasets/
+
+# Training outputs
+epochs/
+statistics/
+result/
+runs/
+*.csv
+*.log
+screenlog.*
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+*.safetensors
+
+# Local environments and editors
+.env
+.env.*
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
